@@ -1,0 +1,721 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1120.1648                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='c47e0993f80eb38af16bd4c629bfa49007ba5d49bb1fc3a1a3a0c123d016f030' _.fcp.WorkbookFingerprinting.true...creator-author-id='c47e0993f80eb38af16bd4c629bfa49007ba5d49bb1fc3a1a3a0c123d016f030' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='18477c61120d810ca225f87081eb912baf7bc187324633834f163bfbf2474267' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='18477c61120d810ca225f87081eb912baf7bc187324633834f163bfbf2474267' original-version='18.1' source-build='2026.3.2 (20263.26.1120.1648)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='world_population' inline='true' name='federated.0w8v5c313frxum1eaqg6i1yfstjm' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='world_population' name='textscan.1ksh2qa11whh481831toh14cypvc'>
+            <connection class='textscan' directory='C:/Users/HP-PC/Downloads/archive (2)' filename='world_population.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1ksh2qa11whh481831toh14cypvc' name='world_population.csv' table='[world_population#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='integer' name='Rank' ordinal='0' />
+            <column datatype='string' name='CCA3' ordinal='1' />
+            <column datatype='string' name='Country/Territory' ordinal='2' />
+            <column datatype='string' name='Capital' ordinal='3' />
+            <column datatype='string' name='Continent' ordinal='4' />
+            <column datatype='integer' name='2022 Population' ordinal='5' />
+            <column datatype='integer' name='2020 Population' ordinal='6' />
+            <column datatype='integer' name='2015 Population' ordinal='7' />
+            <column datatype='integer' name='2010 Population' ordinal='8' />
+            <column datatype='integer' name='2000 Population' ordinal='9' />
+            <column datatype='integer' name='1990 Population' ordinal='10' />
+            <column datatype='integer' name='1980 Population' ordinal='11' />
+            <column datatype='integer' name='1970 Population' ordinal='12' />
+            <column datatype='integer' name='Area (km²)' ordinal='13' />
+            <column datatype='real' name='Density (per km²)' ordinal='14' />
+            <column datatype='real' name='Growth Rate' ordinal='15' />
+            <column datatype='real' name='World Population Percentage' ordinal='16' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[world_population.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Rank]</local-name>
+            <parent-name>[world_population.csv]</parent-name>
+            <remote-alias>Rank</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[world_population.csv_EF36FF04B81744BEB400073CE02A0CFE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>CCA3</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[CCA3]</local-name>
+            <parent-name>[world_population.csv]</parent-name>
+            <remote-alias>CCA3</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[world_population.csv_EF36FF04B81744BEB400073CE02A0CFE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Country/Territory</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Country/Territory]</local-name>
+            <parent-name>[world_population.csv]</parent-name>
+            <remote-alias>Country/Territory</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[world_population.csv_EF36FF04B81744BEB400073CE02A0CFE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Capital</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Capital]</local-name>
+            <parent-name>[world_population.csv]</parent-name>
+            <remote-alias>Capital</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[world_population.csv_EF36FF04B81744BEB400073CE02A0CFE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Continent</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Continent]</local-name>
+            <parent-name>[world_population.csv]</parent-name>
+            <remote-alias>Continent</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[world_population.csv_EF36FF04B81744BEB400073CE02A0CFE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2022 Population</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[2022 Population]</local-name>
+            <parent-name>[world_population.csv]</parent-name>
+            <remote-alias>2022 Population</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[world_population.csv_EF36FF04B81744BEB400073CE02A0CFE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2020 Population</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[2020 Population]</local-name>
+            <parent-name>[world_population.csv]</parent-name>
+            <remote-alias>2020 Population</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[world_population.csv_EF36FF04B81744BEB400073CE02A0CFE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2015 Population</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[2015 Population]</local-name>
+            <parent-name>[world_population.csv]</parent-name>
+            <remote-alias>2015 Population</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[world_population.csv_EF36FF04B81744BEB400073CE02A0CFE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2010 Population</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[2010 Population]</local-name>
+            <parent-name>[world_population.csv]</parent-name>
+            <remote-alias>2010 Population</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[world_population.csv_EF36FF04B81744BEB400073CE02A0CFE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2000 Population</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[2000 Population]</local-name>
+            <parent-name>[world_population.csv]</parent-name>
+            <remote-alias>2000 Population</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[world_population.csv_EF36FF04B81744BEB400073CE02A0CFE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1990 Population</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[1990 Population]</local-name>
+            <parent-name>[world_population.csv]</parent-name>
+            <remote-alias>1990 Population</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[world_population.csv_EF36FF04B81744BEB400073CE02A0CFE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1980 Population</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[1980 Population]</local-name>
+            <parent-name>[world_population.csv]</parent-name>
+            <remote-alias>1980 Population</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[world_population.csv_EF36FF04B81744BEB400073CE02A0CFE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1970 Population</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[1970 Population]</local-name>
+            <parent-name>[world_population.csv]</parent-name>
+            <remote-alias>1970 Population</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[world_population.csv_EF36FF04B81744BEB400073CE02A0CFE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Area (km²)</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Area (km²)]</local-name>
+            <parent-name>[world_population.csv]</parent-name>
+            <remote-alias>Area (km²)</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[world_population.csv_EF36FF04B81744BEB400073CE02A0CFE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Density (per km²)</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Density (per km²)]</local-name>
+            <parent-name>[world_population.csv]</parent-name>
+            <remote-alias>Density (per km²)</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[world_population.csv_EF36FF04B81744BEB400073CE02A0CFE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Growth Rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Growth Rate]</local-name>
+            <parent-name>[world_population.csv]</parent-name>
+            <remote-alias>Growth Rate</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[world_population.csv_EF36FF04B81744BEB400073CE02A0CFE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>World Population Percentage</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[World Population Percentage]</local-name>
+            <parent-name>[world_population.csv]</parent-name>
+            <remote-alias>World Population Percentage</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[world_population.csv_EF36FF04B81744BEB400073CE02A0CFE]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Cca3' datatype='string' name='[CCA3]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Country/Territory]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column caption='world_population.csv' datatype='table' name='[__tableau_internal_object_id__].[world_population.csv_EF36FF04B81744BEB400073CE02A0CFE]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='world_population.csv' id='world_population.csv_EF36FF04B81744BEB400073CE02A0CFE'>
+            <properties context=''>
+              <relation connection='textscan.1ksh2qa11whh481831toh14cypvc' name='world_population.csv' table='[world_population#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='integer' name='Rank' ordinal='0' />
+                  <column datatype='string' name='CCA3' ordinal='1' />
+                  <column datatype='string' name='Country/Territory' ordinal='2' />
+                  <column datatype='string' name='Capital' ordinal='3' />
+                  <column datatype='string' name='Continent' ordinal='4' />
+                  <column datatype='integer' name='2022 Population' ordinal='5' />
+                  <column datatype='integer' name='2020 Population' ordinal='6' />
+                  <column datatype='integer' name='2015 Population' ordinal='7' />
+                  <column datatype='integer' name='2010 Population' ordinal='8' />
+                  <column datatype='integer' name='2000 Population' ordinal='9' />
+                  <column datatype='integer' name='1990 Population' ordinal='10' />
+                  <column datatype='integer' name='1980 Population' ordinal='11' />
+                  <column datatype='integer' name='1970 Population' ordinal='12' />
+                  <column datatype='integer' name='Area (km²)' ordinal='13' />
+                  <column datatype='real' name='Density (per km²)' ordinal='14' />
+                  <column datatype='real' name='Growth Rate' ordinal='15' />
+                  <column datatype='real' name='World Population Percentage' ordinal='16' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Population by Continent, 2022'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='world_population' name='federated.0w8v5c313frxum1eaqg6i1yfstjm' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0w8v5c313frxum1eaqg6i1yfstjm'>
+            <column datatype='integer' name='[2022 Population]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Continent]' role='dimension' type='nominal' />
+            <column-instance column='[Continent]' derivation='None' name='[none:Continent:nk]' pivot='key' type='nominal' />
+            <column-instance column='[2022 Population]' derivation='Sum' name='[sum:2022 Population:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0w8v5c313frxum1eaqg6i1yfstjm].[none:Continent:nk]'>
+            <groupfilter function='level-members' level='[none:Continent:nk]' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0w8v5c313frxum1eaqg6i1yfstjm].[none:Continent:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0w8v5c313frxum1eaqg6i1yfstjm].[sum:2022 Population:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0w8v5c313frxum1eaqg6i1yfstjm].[none:Continent:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0w8v5c313frxum1eaqg6i1yfstjm].[sum:2022 Population:qk]</rows>
+        <cols>[federated.0w8v5c313frxum1eaqg6i1yfstjm].[none:Continent:nk]</cols>
+      </table>
+      <simple-id uuid='{7C71EE7F-E6E1-4C99-82DD-7327B514DF7E}' />
+    </worksheet>
+    <worksheet name='Sheet 2'>
+      <table>
+        <view>
+          <datasources />
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{BC6FD5FB-12F2-44CA-AE2D-A7638908721C}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='800' maxwidth='1000' minheight='800' minwidth='1000' />
+      <datasources>
+        <datasource caption='world_population' name='federated.0w8v5c313frxum1eaqg6i1yfstjm' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0w8v5c313frxum1eaqg6i1yfstjm'>
+        <column datatype='string' name='[Continent]' role='dimension' type='nominal' />
+        <column-instance column='[Continent]' derivation='None' name='[none:Continent:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98000' id='7' param='horz' type-v2='layout-flow' w='98400' x='800' y='1000'>
+            <zone h='98000' id='5' type-v2='layout-basic' w='82400' x='800' y='1000'>
+              <zone h='98000' id='3' name='Population by Continent, 2022' w='82400' x='800' y='1000'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='160' h='98000' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='16000' x='83200' y='1000'>
+              <zone h='20625' id='8' name='Population by Continent, 2022' param='[federated.0w8v5c313frxum1eaqg6i1yfstjm].[none:Continent:nk]' type-v2='filter' values='database' w='16000' x='83200' y='1000'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='10' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98000' id='9' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
+                <zone h='20625' id='8' mode='checkdropdown' name='Population by Continent, 2022' param='[federated.0w8v5c313frxum1eaqg6i1yfstjm].[none:Continent:nk]' type-v2='filter' values='database' w='16000' x='83200' y='1000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='98000' id='3' is-fixed='true' name='Population by Continent, 2022' w='82400' x='800' y='1000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{72EDB44C-5978-45DE-85B4-9C569BF1CC05}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='Population by Continent, 2022'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0w8v5c313frxum1eaqg6i1yfstjm].[none:Continent:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{37444FE1-8977-4E01-BF64-8EF4905AD745}' />
+    </window>
+    <window class='worksheet' name='Sheet 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0w8v5c313frxum1eaqg6i1yfstjm].[none:Continent:nk]</field>
+            <field>[federated.0w8v5c313frxum1eaqg6i1yfstjm].[none:Country/Territory:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{ECE22A7C-9E0A-4DE6-9D3D-80F8B62AB9ED}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Population by Continent, 2022'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='6' />
+      <simple-id uuid='{4FAE14B6-6452-4395-9F95-2E848A340802}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Population by Continent, 2022' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Sheet 2' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAACFUlEQVR4nO3TMQEAIAzAMMC/5yFjRxMFfXpnZg5Eve0A2GQA0gxAmgFIMwBpBiDNAKQZ
+      gDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFI
+      MwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQD
+      kGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBp
+      BiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA
+      0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDN
+      AKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxA
+      mgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZ
+      gDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFI
+      MwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKR9Y+0F
+      fBUOM1sAAAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
