@@ -14,6 +14,7 @@ Exploring population by country and continent using Python (pandas) and Tableau.
 
 - Missing values: none
 - Duplicate rows: none
+  This Data Set is already been Cleaned!
 
 ## Questions and findings
 
